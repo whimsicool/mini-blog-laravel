@@ -7,7 +7,7 @@ use Illuminate\Http\Request;
 
 class PostController extends Controller
 {
-    // semua route kecuali index & show pakai auth middleware
+    // semua route kecuali index & show menggunakan auth middleware
     public function __construct()
     {
         $this->middleware('auth')->except(['index', 'show']);
